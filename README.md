@@ -3,6 +3,9 @@
 
 I will reorganise the files into the folders. However, for the cost optimisation, it is not really possible for this project since the LEDs cannot be on the same side as the phototransistor and thus require a double-sided assembly. Getting only 2pcba rather than 5 only saves $10, so I may as well go with 5. I can pay the extra price that the grant cannot cover. also, some components are really big and cannot be on the same side as phototransistor else it would hit the ground, like the 47uf electrolytic capacitor
 
+"Hey! I understand you don't have a case but we want to see polished projects so a basic enclosure/case is required! Please add it"
+This project is supposed to be an open source sensor that everyone can attatch to their robots or machines. hence, there is no casing for it 
+
 ### The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
 # Introduction
 
