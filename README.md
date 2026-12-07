@@ -1,8 +1,4 @@
-## To the previous review
-No casing for this project because its supposed to be mounted on another project which is a robot. I know the cost of this PCB exceeds the grant limit, I'll cover the rest of the cost myself.
 
-### The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
-# Introduction
 
 I created this project when I saw a super fast line tracing robot. I thought about what was needed and since one of the most crucial components for a line tracing robot is the IR Array Sensor, I decided
 
@@ -27,6 +23,14 @@ Competitive robots require a Start/Stop button which I normally use jumper wires
 
 ![Bottom side of the PCB with the IR emitter an phototransistor](https://user-cdn.hackclub-assets.com/019ece49-ff42-7464-8217-6e605e4036cc/Screenshot%202026-06-16%20at%2010.36.46%E2%80%AFAM.png)
 
+# Quick Note
+- No casing for this project because its supposed to be mounted on another project which is a robot.
+- The cost of this project will exceed the grant limit and I'm prepared to cover it myself. I need the full 5 qty and I do not want to remove any of the components.
+
+
+# Code
+The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
+# Introduction
 # How it all fits together
 I added a Buck-Boost converter which allow you to put 3.3V to 12V into the IR array sensor. Then, the converter will convert it to 5V which is the proper operating voltage for the circuit.
 There are 8 pins which the users can tap into individually with their microcontroller to read the phototransistor readings. There are also another 3 pins. Two for the two INPUT_PULLUP Buttons as well as one for contorlling the daisy chained SK6812 Neopixel LEDs.
