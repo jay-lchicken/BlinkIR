@@ -1,10 +1,5 @@
 ## To the previous review
-"Hey! Cool project, but it needs to be polished a bit before it can be approved, you can organise the files in speicific folders such as PCB/etc. I also believe this can be cost optimized a lot, please take a look at the docs, right now you can get 54$ worth of grant for the project but your BOM is totalling to 3 times of that, you should save costs on the PCBA, by trying to fit all components on one side, using components only from standard libray, getting only 2 pcba rather than 5, etc."
-
-I will reorganise the files into the folders. However, for the cost optimisation, it is not really possible for this project since the LEDs cannot be on the same side as the phototransistor and thus require a double-sided assembly. Getting only 2pcba rather than 5 only saves $10, so I may as well go with 5. I can pay the extra price that the grant cannot cover. also, some components are really big and cannot be on the same side as phototransistor else it would hit the ground, like the 47uf electrolytic capacitor
-
-"Hey! I understand you don't have a case but we want to see polished projects so a basic enclosure/case is required! Please add it"
-This project is supposed to be an open source sensor that everyone can attatch to their robots or machines. hence, there is no casing for it 
+No casing for this project because its supposed to be mounted on another project which is a robot. I know the cost of this PCB exceeds the grant limit, I'll cover the rest of the cost myself.
 
 ### The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
 # Introduction
