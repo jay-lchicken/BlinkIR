@@ -28,8 +28,6 @@ Competitive robots require a Start/Stop button which I normally use jumper wires
 - The cost of this project will exceed the grant limit and I'm prepared to cover it myself. I need the full 5 qty and I do not want to remove any of the components.
 
 
-# Code
-The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
 # Introduction
 # How it all fits together
 I added a Buck-Boost converter which allow you to put 3.3V to 12V into the IR array sensor. Then, the converter will convert it to 5V which is the proper operating voltage for the circuit.
@@ -41,6 +39,9 @@ I decided to go with 4.7K resistors for the phototransistors, this helps balance
 ![Schematic P1](https://cdn.hackclub.com/019ece4e-1aff-7d44-b1b0-35dfb1140ddc/Screenshot%202026-06-16%20at%2010.41.21%E2%80%AFAM.png)
 ![Schematic P2](https://cdn.hackclub.com/019ece4e-82ea-7b56-8ce2-cf0930b38b01/Screenshot%202026-06-16%20at%2010.41.49%E2%80%AFAM.png)
 ![PCB](https://cdn.hackclub.com/019ece4f-2a49-70a7-94f8-dba5ba8c22e0/Screenshot%202026-06-16%20at%2010.42.25%E2%80%AFAM.png)
+
+# Code
+The sample code in the repository basically lights up the corresponding LEDs when the phototransistor detects black. The code also uses button 1 to start the program
 
 # BOM 
 
